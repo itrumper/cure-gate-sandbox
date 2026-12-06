@@ -55,6 +55,8 @@ None: no ADR, no core change (`README.md` is not a Core path in `CLAUDE.md`).
 
 ### M1: the README sentence GitHub: `P12 M1: README sentence`
 
+Done 2026-12-06: #13 in 8a5af24; Review M1 round 1: 0 blocking (PR #14).
+
 Demo, from the repo root on the plan branch (`<running copy>` as the director names it):
 
 1. `grep -cxF "<S>" README.md` prints `1`; `wc -l < README.md` prints `3`
@@ -85,3 +87,4 @@ One bullet per entry (bare lines render as one paragraph).
 - 2026-11-11 headless: #11 is absorbed by a new work-item issue, not reused, so its `agent:approved` body is never edited (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan)
 - 2026-11-11 critique (plan critic, fable): accepted 1 (demo uses `issue-context.sh`, baseline recorded), 2 (one demo for O1), 4 (gate wording), 6 (risk now checked by the demo), 7 (mechanical demo), 8 (exact sentence S), 9 (Goal-line alternative named); rejected 3's `<n>` = 11, because `workflow.md`, Artifacts makes the plan id a `plan` issue and #11 is the goal's issue, not a plan
 - 2026-11-11 headless: approved (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan)
+- 2026-12-06 headless: M1 accepted: O1's oracle (`spec #11`) is a machine check, the three demo commands, all three green at 8a5af24; no `proposed` ADR (row: milestone acceptance within the plan)
