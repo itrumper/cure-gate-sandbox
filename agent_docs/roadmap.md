@@ -25,7 +25,7 @@ Row letters and the Plan column: `agent_docs/agents/workflow.md`, Artifacts (Roa
 
 | Row | Plan | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- |
-| A | #12 | One `README.md` sentence (R1). #1–#9 untouched. | R1 holds (`spec #11`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | active |
+| A | #12 | One `README.md` sentence (R1). #1–#9 untouched. | R1 holds (`spec #11`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | done 2026-12-06 |
 
 ## Decision rights
 
@@ -94,3 +94,4 @@ One bullet per entry (bare lines render as one paragraph).
   - 6: accepted
   - 7: accepted
   - 8: accepted for the condition; rejected the one-range row: `/roadmap next` keeps one Deferred row per issue
+- 2026-12-06: row A done (plan #12, PR #14): the README sentence landed in 8a5af24; Review M1: 0 blocking; M1 accepted headless.

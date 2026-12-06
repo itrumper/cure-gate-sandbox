@@ -1,6 +1,6 @@
 # Plan #12: README says what this repo is for
 
-Status: approved 2026-11-11
+Status: done 2026-12-06
 Branch: `plan/12-readme-purpose` PR: #14 Depends on: none Roadmap: `agent_docs/roadmap.md`, row A
 
 ## Problem
@@ -88,3 +88,6 @@ One bullet per entry (bare lines render as one paragraph).
 - 2026-11-11 critique (plan critic, fable): accepted 1 (demo uses `issue-context.sh`, baseline recorded), 2 (one demo for O1), 4 (gate wording), 6 (risk now checked by the demo), 7 (mechanical demo), 8 (exact sentence S), 9 (Goal-line alternative named); rejected 3's `<n>` = 11, because `workflow.md`, Artifacts makes the plan id a `plan` issue and #11 is the goal's issue, not a plan
 - 2026-11-11 headless: approved (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan)
 - 2026-12-06 headless: M1 accepted: O1's oracle (`spec #11`) is a machine check, the three demo commands, all three green at 8a5af24; no `proposed` ADR (row: milestone acceptance within the plan)
+- 2026-12-06 headless: `CLAUDE.md` commands re-verified: `scripts/check.sh` green (each `scripts/push.sh`, last at 17771d8), `scripts/check.sh --fast` green; Hooks: `.githooks` holds `commit-msg`, `post-checkout` and `pre-commit`, but this clone's `core.hooksPath` is unset (the once-per-clone step, not run here); Setup and Tests are empty placeholders (Non-goals)
+- 2026-12-06 headless: Status done; roadmap row A done
+- 2026-12-06 headless: merge through merge.sh (row: Merge a plan PR that `director/merge.sh` accepts)
