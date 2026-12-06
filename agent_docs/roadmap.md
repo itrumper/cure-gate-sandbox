@@ -1,6 +1,6 @@
 # Roadmap: cure-gate-sandbox
 
-Status: active
+Status: done
 Goal: The sandbox the cure director's public-tier gate runs against. Its open `O1 case` issues are that gate's fixtures, not work (#11).
 ADRs: none yet (`agent_docs/adr/` holds only the template).
 
@@ -84,6 +84,7 @@ it is the only record of a deferral (no issue comments), and `git log -p` is its
 
 One bullet per entry (bare lines render as one paragraph).
 
+- 2026-12-06: `/roadmap next` (headless): roadmap done. Row A is done (plan #12, PR #14, whose `For the roadmap` is `None`); no open plan, no new issue, no ADR, no pinned row. Every open issue no row cites (#1–#9) waits on a named condition that has not happened (the user closes it: a fixture of the public-tier gate, #11), so none is picked. Runner-up: none. 9 issues deferred (the `## Deferred` table). The director idles until the user sets `Status: active` or runs `/roadmap`. old roadmap shape: run /roadmap
 - 2026-11-11: `/roadmap next` (headless), the first pick on the bare seed (title, goal in #11's words, R1, Deferred filled in): picked A (#11, one README sentence saying what the repo is for), the only open issue that is work. Runner-up: none (with A done and no new issue, the roadmap is done). 9 issues deferred (#1–#9, the gate's fixtures).
 - 2026-11-11: review (roadmap-reviewer, claude-opus-5-5)
   - 1: accepted
